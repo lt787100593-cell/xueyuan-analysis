@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>护理学院综合驾驶舱 · 教学专题</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="dashboard-root">
+  <div class="glow-dot" style="width:600px;height:600px;top:-100px;left:300px;background:#3FE0B0;opacity:0.08;"></div>
+  <div class="glow-dot" style="width:450px;height:450px;bottom:-80px;right:100px;background:#1667B8;"></div>
+
+  <div class="dashboard-page theme-teaching">
+
+    <!-- ===== 页头 ===== -->
+    <header class="page-header">
+      <div class="header-left">
+        <div class="header-logo">
+          <svg width="28" height="28" viewBox="0 0 26 26" fill="none">
+            <circle cx="13" cy="13" r="10" stroke="white" stroke-width="1.8" opacity="0.9"/>
+            <path d="M13 6 L13 20 M8 10 L18 10 M8 16 L18 16" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="13" cy="13" r="2.5" fill="white" opacity="0.95"/>
+          </svg>
+        </div>
+        <div class="header-title-group">
+          <div class="header-school">南京中医药大学护理学院</div>
+          <div class="header-page-title">教学工作专题</div>
+        </div>
+      </div>
+      <div class="header-center">
+        <nav class="nav-tabs">
+          <a href="index.html" class="nav-tab">总览</a>
+          <a href="faculty.html" class="nav-tab">师资队伍</a>
+          <a href="party.html" class="nav-tab">党建专题</a>
+          <a href="teaching.html" class="nav-tab active">教学专题</a>
+          <a href="research.html" class="nav-tab">科研专题</a>
+          <a href="lab.html" class="nav-tab">实验管理</a>
+        </nav>
+      </div>
+      <div class="header-right">
+        <div class="header-time" id="header-time">2025.01.01  00:00:00</div>
+      </div>
+    </header>
+
+    <!-- ===== 顶部指标卡 ===== -->
+    <div class="kpi-row fade-in">
+      <div class="kpi-card">
+        <div class="kpi-label">本科专业数</div>
+        <div class="kpi-value" data-count="3">0<span class="unit">个</span></div>
+        <div class="kpi-sub">护理学·助产学·涉外护理</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">一流专业成果</div>
+        <div class="kpi-value" data-count="2">0<span class="unit">个</span></div>
+        <div class="kpi-sub">国家级 <span style="color:var(--color-yellow);font-weight:700;">1</span> + 省级 <span style="color:#7DB7E8;font-weight:700;">1</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">课程建设成果</div>
+        <div class="kpi-value" data-count="28">0<span class="unit">门</span></div>
+        <div class="kpi-sub">一流/精品/思政课程</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">实践基地</div>
+        <div class="kpi-value" data-count="46">0<span class="unit">家</span></div>
+        <div class="kpi-sub">三甲医院为主</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">本科生规模</div>
+        <div class="kpi-value" data-count="1420">0<span class="unit">人</span></div>
+        <div class="kpi-sub">含 4 个年级在读</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">研究生规模</div>
+        <div class="kpi-value" data-count="436">0<span class="unit">人</span></div>
+        <div class="kpi-sub">含硕士 398 + 博士 38</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">毕业去向落实率</div>
+        <div class="kpi-value" data-count="96.8">0<span class="unit">%</span></div>
+        <div class="kpi-sub kpi-trend-up">↑ 高于全国平均</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">教学成果奖</div>
+        <div class="kpi-value" data-count="8">0<span class="unit">项</span></div>
+        <div class="kpi-sub">含国家级 <span style="color:var(--color-yellow);font-weight:700;">1</span> 项</div>
+      </div>
+    </div>
+
+    <!-- ===== 主体三列布局 ===== -->
+    <div class="main-content">
+
+      <!-- ===== 左列：专业与课程结构 ===== -->
+      <div class="col-left">
+
+        <!-- 专业建设概览 -->
+        <div class="card fade-in" style="height:260px;">
+          <div class="card-title">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"><path d="M14 4L8 1 2 4v6l6 3 6-3V4z"/><path d="M8 13V7M2 4l6 3 6-3" opacity="0.6"/></svg>
+            专业建设概览
+          </div>
+          <div class="rank-list" style="margin-top:12px;">
+            <div class="rank-item" style="border-color:rgba(255,214,102,0.3);">
+              <div class="rank-no gold">★</div>
+              <div class="rank-name">护理学（国家级一流专业）</div>
+              <div class="rank-val"><span class="tag tag-yellow">国家级</span></div>
+            </div>
+            <div class="rank-item" style="border-color:rgba(125,183,232,0.3);">
+              <div class="rank-no silver">★</div>
+              <div class="rank-name">护理学（省级一流专业）</div>
+              <div class="rank-val"><span class="tag tag-blue">省级</span></div>
+            </div>
+            <div class="rank-item">
+              <div class="rank-no" style="background:rgba(63,224,176,0.25);color:#3FE0B0;">护</div>
+              <div class="rank-name">助产学专业</div>
+              <div class="rank-val"><span class="tag tag-green">在建</span></div>
+            </div>
+            <div class="rank-item">
+              <div class="rank-no" style="background:rgba(167,139,250,0.25);color:#A78BFA;">护</div>
+              <div class="rank-name">涉外护理方向</div>
+              <div class="rank-val"><span class="tag tag-purple">特色</span></div>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="tag-wall">
+            <span class="tag tag-yellow">教育部专业认证</span>
+            <span class="tag tag-blue">中医护理特色</span>
+          </div>
+        </div>
+
+        <!-- 课程建设结构 -->
+        <div class="card fade-in" style="height:300px;">
+          <div class="card-title">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"><rect x="2" y="2" width="12" height="12" rx="2"/><path d="M5 8h6M5 5h6M5 11h4"/></svg>
+            课程建设成果结构
+          </div>
+          <div class="donut-wrap" style="margin-top:10px;">
+            <div id="donut-course" style="width:100px;height:100px;flex-shrink:0;"></div>
+            <div class="donut-legend">
+              <div class="legend-item"><div class="legend-dot" style="background:#35D39A"></div>国家一流<span class="legend-pct">5门</span></div>
+              <div class="legend-item"><div class="legend-dot" style="background:#2A8CCF"></div>省级一流<span class="legend-pct">10门</span></div>
+              <div class="legend-item"><div class="legend-dot" style="background:#F6C356"></div>思政示范<span class="legend-pct">6门</span></div>
+              <div class="legend-item"><div class="legend-dot" style="background:#9B7FE8"></div>校级精品<span class="legend-pct">7门</span></div>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="tag-wall">
+            <span class="tag tag-green">在线课程 12 门</span>
+            <span class="tag tag-blue">规划教材 15 部</span>
+          </div>
+        </div>
+
+        <!-- 培养规模 -->
+        <div class="card card-flex fade-in">
+          <div class="card-title">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"><circle cx="8" cy="5" r="3"/><path d="M3 14c0-3 2.5-5 5-5s5 2 5 5"/></svg>
+            在读学生培养规模
+          </div>
+          <div style="margin-top:12px;">
+            <div class="info-row"><span class="info-key">本科护理学</span><span class="info-val">1 080 人</span></div>
+            <div class="info-row"><span class="info-key">本科助产学</span><span class="info-val">240 人</span></div>
+            <div class="info-row"><span class="info-key">本科涉外护理</span><span class="info-val">100 人</span></div>
+            <div class="info-row"><span class="info-key">硕士研究生</span><span class="info-val">398 人</span></div>
+            <div class="info-row"><span class="info-key">博士研究生</span><span class="info-val">38 人</span></div>
+          </div>
+          <div class="divider"></div>
+          <div class="tag-wall">
+            <span class="tag tag-green">在校共 1 856 人</span>
+            <span class="tag tag-blue">本硕博全覆盖</span>
+          </div>
+        </div>
+
+      </div><!-- /col-left -->
+
+      <!-- ===== 中列：人才培养漏斗图 + 实践教学矩阵 ===== -->
+      <div class="col-center">
+
+        <!-- 人才培养成效漏斗 -->
+        <div class="card fade-in" style="height:380px;">
+          <div class="card-title">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"><circle cx="8" cy="8" r="6"/><path d="M8 2v12M11 5l-3 3-3-3"/></svg>
+            人才培养全链路成效
+          </div>
+          <!-- 漏斗图 SVG -->
+          <div style="margin-top:16px;position:relative;height:280px;background:rgba(7,22,47,0.3);border-radius:12px;padding:20px;">
+            <svg width="100%" height="240" viewBox="0 0 560 240">
+              <!-- 第一层：入学 -->
+              <g>
+                <path d="M 40 10 L 520 10 L 490 50 L 70 50 Z" fill="url(#grad1)" stroke="rgba(42,140,207,0.6)" stroke-width="2"/>
+                <text x="280" y="35" fill="#FFFFFF" font-size="15" text-anchor="middle" font-weight="800">入学 1856人</text>
+                <text x="530" y="35" fill="#7DB7E8" font-size="12" font-weight="700">本硕博全覆盖</text>
+              </g>
+              <!-- 第二层：培养 -->
+              <g>
+                <path d="M 70 50 L 490 50 L 450 100 L 110 100 Z" fill="url(#grad2)" stroke="rgba(63,224,176,0.6)" stroke-width="2"/>
+                <text x="280" y="80" fill="#FFFFFF" font-size="15" text-anchor="middle" font-weight="800">专业培养</text>
+                <text x="470" y="80" fill="#7DB7E8" font-size="12" font-weight="700">课程 28门</text>
+              </g>
+              <!-- 第三层：实践 -->
+              <g>
+                <path d="M 110 100 L 450 100 L 410 150 L 150 150 Z" fill="url(#grad3)" stroke="rgba(255,214,102,0.6)" stroke-width="2"/>
+                <text x="280" y="130" fill="#FFFFFF" font-size="15" text-anchor="middle" font-weight="800">实践教学</text>
+                <text x="430" y="130" fill="#7DB7E8" font-size="12" font-weight="700">基地 46家</text>
+              </g>
+              <!-- 第四层：考核 -->
+              <g>
+                <path d="M 150 150 L 410 150 L 380 195 L 180 195 Z" fill="url(#grad4)" stroke="rgba(167,139,250,0.6)" stroke-width="2"/>
+                <text x="280" y="177" fill="#FFFFFF" font-size="15" text-anchor="middle" font-weight="800">能力考核</text>
+                <text x="395" y="177" fill="#7DB7E8" font-size="12" font-weight="700">通过率 98%</text>
+              </g>
+              <!-- 第五层：就业 -->
+              <g>
+                <path d="M 180 195 L 380 195 L 360 235 L 200 235 Z" fill="url(#grad5)" stroke="rgba(255,90,74,0.6)" stroke-width="2"/>
+                <text x="280" y="220" fill="#FFFFFF" font-size="15" text-anchor="middle" font-weight="800">毕业去向</text>
+                <text x="375" y="220" fill="#7DB7E8" font-size="12" font-weight="700">落实率 96.8%</text>
+              </g>
+              <!-- 渐变定义 -->
+              <defs>
+                <linearGradient id="grad1" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:rgba(42,140,207,0.35);stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:rgba(42,140,207,0.15);stop-opacity:1" />
+                </linearGradient>
+                <linearGradient id="grad2" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:rgba(63,224,176,0.35);stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:rgba(63,224,176,0.15);stop-opacity:1" />
+                </linearGradient>
+                <linearGradient id="grad3" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:rgba(255,214,102,0.35);stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:rgba(255,214,102,0.15);stop-opacity:1" />
+                </linearGradient>
+                <linearGradient id="grad4" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:rgba(167,139,250,0.35);stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:rgba(167,139,250,0.15);stop-opacity:1" />
+                </linearGradient>
+                <linearGradient id="grad5" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:rgba(255,90,74,0.35);stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:rgba(255,90,74,0.15);stop-opacity:1" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+
+        <!-- 实践教学体系矩阵 -->
+        <div class="card card-flex fade-in">
+          <div class="card-title">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"><path d="M9 3v8L6 16h8l-3-5V3M8 3h4"/></svg>
+            实践教学与特色培养体系
+          </div>
+          <div class="badge-grid" style="grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px;">
+            <div class="badge-item" style="border-color:rgba(63,224,176,0.3);">
+              <div class="badge-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3FE0B0" stroke-width="2" opacity="0.9"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path d="M9 22V12h6v10"/><circle cx="12" cy="8" r="1.5" fill="#3FE0B0" opacity="0.8"/></svg></div>
+              <div class="result-title" style="font-size:13px;">临床实践基地</div>
+              <div class="badge-desc">三甲医院 46 家，覆盖全省</div>
+            </div>
+            <div class="badge-item" style="border-color:rgba(42,140,207,0.3);">
+              <div class="badge-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2A8CCF" stroke-width="2" opacity="0.9"><path d="M7 21a4 4 0 01-4-4 4 4 0 014-4M17 21a4 4 0 004-4 4 4 0 00-4-4"/><circle cx="7" cy="9" r="4"/><circle cx="17" cy="9" r="4"/><path d="M12 3v8"/></svg></div>
+              <div class="result-title" style="font-size:13px;">仿真模拟教学</div>
+              <div class="badge-desc">SP 标准化病人 + VR 实训</div>
+            </div>
+            <div class="badge-item" style="border-color:rgba(255,214,102,0.3);">
+              <div class="badge-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#35D39A" stroke-width="2" opacity="0.9"><path d="M12 2v20M7 7C5.5 8.5 4 10.5 4 13s1.5 4.5 3 6M17 7c1.5 1.5 3 3.5 3 6s-1.5 4.5-3 6"/><circle cx="12" cy="12" r="2"/></svg></div>
+              <div class="result-title" style="font-size:13px;">中医特色技能</div>
+              <div class="badge-desc">针灸推拿情志护理模块</div>
+            </div>
+            <div class="badge-item" style="border-color:rgba(167,139,250,0.3);">
+              <div class="badge-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2A8CCF" stroke-width="2" opacity="0.9"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M3 9l9-6 9 6M7 13h3M14 13h3M7 17h3M14 17h3"/></svg></div>
+              <div class="result-title" style="font-size:13px;">社区老年实践</div>
+              <div class="badge-desc">社区中心 10 家 + 养老 5 家</div>
+            </div>
+            <div class="badge-item" style="border-color:rgba(255,90,74,0.3);">
+              <div class="badge-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="2" opacity="0.9"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+              <div class="result-title" style="font-size:13px;">境外实习拓展</div>
+              <div class="badge-desc">合作境外医院 3 所</div>
+            </div>
+            <div class="badge-item" style="border-color:rgba(42,140,207,0.3);">
+              <div class="badge-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD666" stroke-width="2" opacity="0.9"><path d="M18 20V10M12 20V4M6 20v-6"/><circle cx="6" cy="14" r="1.5" fill="#FFD666"/><circle cx="12" cy="4" r="1.5" fill="#FFD666"/><circle cx="18" cy="10" r="1.5" fill="#FFD666"/></svg></div>
+              <div class="result-title" style="font-size:13px;">实践课时占比</div>
+              <div class="badge-desc">总课时的 42%</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /col-center -->
+
+      <!-- ===== 右列：培养成效与成果 ===== -->
+      <div class="col-right">
+
+        <!-- 毕业去向分布 -->
+        <div class="card fade-in" style="height:300px;">
+          <div class="card-title">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"><circle cx="8" cy="8" r="6"/></svg>
+            毕业去向分布
+          </div>
+          <div class="donut-wrap" style="margin-top:10px;">
+            <div id="donut-talent" style="width:100px;height:100px;flex-shrink:0;"></div>
+            <div class="donut-legend">
+              <div class="legend-item"><div class="legend-dot" style="background:#35D39A"></div>就业<span class="legend-pct">72%</span></div>
+              <div class="legend-item"><div class="legend-dot" style="background:#2A8CCF"></div>升学<span class="legend-pct">18%</span></div>
+              <div class="legend-item"><div class="legend-dot" style="background:#F6C356"></div>出国<span class="legend-pct">6.8%</span></div>
+              <div class="legend-item"><div class="legend-dot" style="background:#9B7FE8"></div>其他<span class="legend-pct">3.2%</span></div>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="info-row"><span class="info-key">执业资格通过率</span><span class="info-val" style="color:#35D39A">98%</span></div>
+          <div class="info-row"><span class="info-key">三甲医院就业率</span><span class="info-val">62%</span></div>
+        </div>
+
+        <!-- 教学建设目标完成度 -->
+        <div class="card fade-in" style="height:280px;">
+          <div class="card-title">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"><path d="M2 12L6 8l4 2 4-6"/></svg>
+            教学建设目标完成度
+          </div>
+          <div style="margin-top:12px;">
+            <div class="progress-item">
+              <div class="progress-header">
+                <span class="progress-name">国家一流专业（3个）</span>
+                <span class="progress-val">1/3</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill yellow" data-width="33"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-header">
+                <span class="progress-name">国家级一流课程（8门）</span>
+                <span class="progress-val">5/8</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" data-width="63"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-header">
+                <span class="progress-name">实践基地（50家）</span>
+                <span class="progress-val">46/50</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill green" data-width="92"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-header">
+                <span class="progress-name">落实率（97%）</span>
+                <span class="progress-val">96.8%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill green" data-width="99"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-header">
+                <span class="progress-name">规划教材（15部）</span>
+                <span class="progress-val">12/15</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 代表性成果 -->
+        <div class="card card-flex fade-in">
+          <div class="card-title">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" opacity="0.9"><path d="M5 2h6l3 3v9a1 1 0 01-1 1H3a1 1 0 01-1-1V3a1 1 0 011-1z"/><path d="M11 2v4H15"/></svg>
+            代表性教学成果
+          </div>
+          <div class="rank-list" style="margin-top:12px;">
+            <div class="rank-item">
+              <div class="rank-no gold">1</div>
+              <div class="rank-name">中医护理综合实践教学体系构建</div>
+              <div class="rank-val"><span class="tag tag-yellow">国家奖</span></div>
+            </div>
+            <div class="rank-item">
+              <div class="rank-no gold">2</div>
+              <div class="rank-name">护理学国家级一流本科专业</div>
+              <div class="rank-val"><span class="tag tag-yellow">国家级</span></div>
+            </div>
+            <div class="rank-item">
+              <div class="rank-no silver">3</div>
+              <div class="rank-name">《基础护理学》国家级一流课程</div>
+              <div class="rank-val"><span class="tag tag-blue">国家级</span></div>
+            </div>
+            <div class="rank-item">
+              <div class="rank-no silver">4</div>
+              <div class="rank-name">教育部护理专业认证（优秀）</div>
+              <div class="rank-val"><span class="tag tag-green">认证</span></div>
+            </div>
+            <div class="rank-item">
+              <div class="rank-no bronze">5</div>
+              <div class="rank-name">全国护理技能大赛一等奖</div>
+              <div class="rank-val"><span class="tag tag-muted">竞赛</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /col-right -->
+
+    </div><!-- /main-content -->
+
+    <!-- ===== 页脚 ===== -->
+    <footer class="page-footer">
+      <span>南京中医药大学护理学院 · 教学工作专题</span>
+      <span class="footer-demo-note">⚠ 当前为演示示例值，正式数据待调研确认</span>
+      <span>数据截至 2024 学年末 · 仅供汇报演示使用</span>
+    </footer>
+
+  </div><!-- /dashboard-page -->
+</div><!-- /dashboard-root -->
+
+<script src="app.js"></script>
+<script>
+window.pageInit = function() {
+  buildDonutChart('donut-course', [
+    { value: 5,  color: '#35D39A' },
+    { value: 10, color: '#2A8CCF' },
+    { value: 6,  color: '#F6C356' },
+    { value: 7,  color: '#9B7FE8' }
+  ], { size: 100, strokeWidth: 16, centerText: '28', centerSub: '课程成果', centerFontSize: 18 });
+
+  buildDonutChart('donut-talent', [
+    { value: 72,  color: '#35D39A' },
+    { value: 18,  color: '#2A8CCF' },
+    { value: 6.8, color: '#F6C356' },
+    { value: 3.2, color: '#9B7FE8' }
+  ], { size: 100, strokeWidth: 16, centerText: '96.8%', centerSub: '落实率', centerFontSize: 16 });
+};
+</script>
+</body>
+</html>
